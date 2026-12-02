@@ -1,23 +1,23 @@
 export const INCOME = [
   ['Salary', 'payments'], ['Hourly Wages', 'schedule'], ['Business Income', 'storefront'],
   ['Freelance Income', 'draw'], ['Bonuses and Commissions', 'workspace_premium'],
-  ['Investment Income', 'trending_up'], ['Rental Income', 'apartment'],
+  ['Investment Income', 'trending_up'], ['Interest Income', 'percent'], ['Rental Income', 'apartment'],
   ['Retirement Income', 'elderly'], ['Passive Income', 'spa'], ['Side Hustles', 'bolt'],
-  ['Gifts Received', 'redeem'], ['Tax Refund', 'receipt_long'],
+  ['Gifts Received', 'redeem'], ['Cashback & Rewards', 'stars'], ['Refunds', 'undo'], ['Tax Refund', 'receipt_long'],
   ['Subscription Reimbursement', 'autorenew'], ['Friend Transfers', 'swap_horiz'],
   ['Loaned Money Received', 'handshake']
 ]
 
 export const EXPENSE = [
-  ['Housing', 'home'], ['Utilities', 'lightbulb'], ['Food', 'restaurant'],
-  ['Transportation', 'directions_car'], ['Car & Fuel', 'local_gas_station'], ['Medical & Healthcare', 'medical_services'],
+  ['Housing', 'home'], ['Utilities', 'lightbulb'], ['Phone & Internet', 'wifi'], ['Food', 'shopping_cart'], ['Coffee & Snacks', 'local_cafe'], ['Fast Food', 'fastfood'], ['Restaurants', 'restaurant'], ['Alcohol & Bars', 'local_bar'],
+  ['Transportation', 'directions_car'], ['Fuel', 'local_gas_station'], ['Car Maintenance', 'car_repair'], ['Parking', 'local_parking'], ['Car Insurance', 'car_crash'], ['Car Registration', 'id_card'], ['Medical & Healthcare', 'medical_services'],
   ['Insurance', 'shield'], ['Savings & Investments', 'savings'],
-  ['Personal Spending', 'shopping_bag'], ['Debts', 'credit_card'],
-  ['Education & Training', 'school'], ['Personal Care', 'face'], ['Clothing', 'checkroom'],
-  ['Streaming Service', 'live_tv'], ['Recreation & Entertainment', 'attractions'],
+  ['Personal Spending', 'shopping_bag'], ['Online Shopping', 'local_shipping'], ['Household', 'cleaning_services'], ['Home & Furniture', 'chair'], ['Electronics & Tech', 'devices'], ['Debts', 'credit_card'], ['Bank Fees', 'account_balance'],
+  ['Education & Training', 'school'], ['Personal Care', 'face'], ['Fitness & Gym', 'fitness_center'], ['Clothing', 'checkroom'],
+  ['Streaming Service', 'live_tv'], ['Software & Subscriptions', 'terminal'], ['Recreation & Entertainment', 'attractions'],
   ['Travel', 'flight'], ['Gifts & Donations', 'volunteer_activism'], ['Pets', 'pets'],
   ['Money Lent to Friends', 'currency_exchange'], ['Debts to Friends', 'request_quote'],
-  ['Government & Immigration', 'assured_workload'], ['Other', 'category']
+  ['Government & Immigration', 'assured_workload'], ['Taxes', 'account_balance_wallet'], ['Work Expenses', 'work'], ['Other', 'category']
 ]
 
 export const CATEGORY_ICON = Object.fromEntries([...INCOME, ...EXPENSE])
@@ -61,12 +61,12 @@ export const DEFAULT_SETTINGS = {
 }
 
 export const BILL_CATS = [
-  'Housing', 'Utilities', 'Insurance', 'Debts', 'Savings & Investments',
+  'Housing', 'Utilities', 'Phone & Internet', 'Insurance', 'Car Insurance', 'Debts', 'Savings & Investments',
   'Medical & Healthcare', 'Debts to Friends'
 ]
 
 export const SUB_CATS = [
-  'Streaming Service', 'Education & Training', 'Personal Care', 'Recreation & Entertainment'
+  'Streaming Service', 'Software & Subscriptions', 'Education & Training', 'Personal Care', 'Fitness & Gym', 'Recreation & Entertainment'
 ]
 
 export const TONES = {
